@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:45:23.852373+00:00",
+  "updated_at": "2026-12-19T21:00:04.039009+00:00",
   "source": "ESPN public scoreboard",
   "coverage": {
     "competitions_attempted": 20,
@@ -37,7 +37,7 @@
     },
     {
       "competition": "Italy Serie B",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "error": "HTTP Error 400: Bad Request"
     },
     {
       "competition": "France Ligue 1",
